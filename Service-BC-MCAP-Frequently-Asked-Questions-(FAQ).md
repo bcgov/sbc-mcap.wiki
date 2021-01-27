@@ -41,6 +41,6 @@ Q. What is the `openshift` directory for?
 
 >It contains some deployment file needed to deploy the MCAP Demo page to an OpenShift server.  You can mostly ignore it unless you are interested in deploying to OpenShift.
 
-Q. Who should I contact for more information
+Q. Who should I contact for more information?
 
 > SBCContactCentreInfo@gov.bc.ca
