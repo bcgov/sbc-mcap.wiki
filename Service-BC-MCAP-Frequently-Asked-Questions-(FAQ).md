@@ -31,7 +31,7 @@ The Agent skill and MCAP URL will be provided by Maximus Canada upon request.
 
 Q. Who can use this functionality?
 
->---Link to onboarding to SBC Contact Center Services
+Webchat is available to Provincial Government Ministries. For more information on how to onboard, please contact SBCContactCentreInfo@gov.bc.ca
 
 Q. How do I determine the "hours of operation" of the Web Chat & Live Assist services?
 
