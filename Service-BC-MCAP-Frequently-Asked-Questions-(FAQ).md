@@ -40,3 +40,7 @@ Q. How do I determine the "hours of operation" of the Web Chat & Live Assist ser
 Q. What is the `openshift` directory for?
 
 >It contains some deployment file needed to deploy the MCAP Demo page to an OpenShift server.  You can mostly ignore it unless you are interested in deploying to OpenShift.
+
+Q. Who should I contact for more information
+
+> SBCContactCentreInfo@gov.bc.ca
