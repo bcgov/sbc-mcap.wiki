@@ -35,7 +35,7 @@ Q. Who can use this functionality?
 
 Q. How do I determine the "hours of operation" of the Web Chat & Live Assist services?
 
->Hours of Operation are determined by a single Web Service call.  An example of this is shown in the Live Assist example code.  The `SPA_ENV_MCAP_MAINTENANCE_FLAG` variable returned from that server determines if services are open.  This feature will be updated in future web service releases to include more granular hours of operation information.
+>Hours of Operation (Open/Closed) are determined by a single Web Service call.  An example how to call this web service is shown src/examples/schedule. Another example of using the schedule web service is included in the webchat example code located in/src/examples/webchat
 
 Q. What is the `openshift` directory for?
 
